@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --brand-bg: #07111f;
+    --brand-surface: #0a192f;
+    --brand-card: #0f2238;
+    --brand-border: #1e3a5f;
+    --brand-primary: #00629b;
+    --brand-primary-hover: #0077bd;
+    --brand-accent: #00b5e2;
+    --brand-accent-light: #38bdf8;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #07111f;
+    color: #f1f5f9;
+  }
+}
+
+/* Generous focus ring using cyan accent */
+.focus-brand:focus-visible {
+  outline: 2px solid #00b5e2;
+  outline-offset: 2px;
+}
